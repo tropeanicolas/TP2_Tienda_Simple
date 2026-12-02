@@ -6,8 +6,8 @@ Aplicación full-stack contenerizada para el catálogo de **Tienda Simple Instru
 
 * **Repositorio GitHub:** https://github.com/tropeanicolas/TP2_Tienda_Simple
 * **Frontend (Vercel):** https://tp-2-tienda-simple.vercel.app
-* **Backend API (Render):** https://tp2-tienda-simple-backend.onrender.com
-* **Endpoint de productos:** https://tp2-tienda-simple-backend.onrender.com/api/productos
+* **Backend API (Render):** https://tp2-tienda-simple.onrender.com
+* **Endpoint de productos:** https://tp2-tienda-simple.onrender.com/api/productos
 * **Tablero Kanban:** https://github.com/users/tropeanicolas/projects/2
 
 ## Arquitectura y despliegue
@@ -19,7 +19,17 @@ Aplicación full-stack contenerizada para el catálogo de **Tienda Simple Instru
 ## Ejecución local
 
 ### Backend
+
 ```bash
 cd backend
 npm install
 npm start
+```
+
+### Frontend
+
+```bash
+cd tienda-simple
+npm install
+npm run dev
+```
